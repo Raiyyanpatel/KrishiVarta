@@ -1,0 +1,75 @@
+{
+  "model_name": "irrigation",
+  "version": "1.0.0",
+  "model_type": "RandomForestClassifier",
+  "num_classes": 3,
+  "input": {
+    "name": "input",
+    "shape": [
+      1,
+      4
+    ],
+    "dtype": "float32",
+    "features": [
+      "Soil_Moisture",
+      "Temperature_C",
+      "Humidity",
+      "Rainfall_mm"
+    ],
+    "feature_info": {
+      "Soil_Moisture": {
+        "name": "Soil Moisture",
+        "unit": "%",
+        "range": "0-100"
+      },
+      "Temperature_C": {
+        "name": "Temperature",
+        "unit": "\u00b0C",
+        "range": "10-45"
+      },
+      "Humidity": {
+        "name": "Humidity",
+        "unit": "%",
+        "range": "0-100"
+      },
+      "Rainfall_mm": {
+        "name": "Rainfall",
+        "unit": "mm",
+        "range": "0-2500"
+      }
+    }
+  },
+  "preprocessing": {
+    "type": "standard_scaler",
+    "mean": [
+      37.1445025,
+      27.0158025,
+      60.237433749999994,
+      1251.580375
+    ],
+    "scale": [
+      16.454956325602744,
+      8.626801606388879,
+      20.13555131730594,
+      712.6050917374814
+    ]
+  },
+  "output": {
+    "type": "classification",
+    "labels": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "label_mapping": {
+      "0": "High",
+      "1": "Low",
+      "2": "Medium"
+    },
+    "recommendations": {
+      "High": "Immediate irrigation is highly recommended!",
+      "Medium": "Consider irrigation within the next few hours.",
+      "Low": "No immediate irrigation needed."
+    }
+  }
+}

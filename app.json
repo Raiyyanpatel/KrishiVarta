@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "KrishiVarta",
+    "slug": "krishivarta",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.krishivarta.app"
+    },
+    "android": {
+      "package": "com.krishivarta.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    }
+  }
+}

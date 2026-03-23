@@ -1,0 +1,134 @@
+{
+  "model_name": "soil_health",
+  "version": "1.0.0",
+  "model_type": "RandomForestClassifier",
+  "num_classes": 3,
+  "input": {
+    "name": "input",
+    "shape": [
+      1,
+      12
+    ],
+    "dtype": "float32",
+    "features": [
+      "N",
+      "P",
+      "K",
+      "pH",
+      "EC",
+      "OC",
+      "S",
+      "Zn",
+      "Fe",
+      "Cu",
+      "Mn",
+      "B"
+    ],
+    "feature_info": {
+      "N": {
+        "name": "Nitrogen",
+        "unit": "kg/ha",
+        "range": "0-400"
+      },
+      "P": {
+        "name": "Phosphorus",
+        "unit": "kg/ha",
+        "range": "0-20"
+      },
+      "K": {
+        "name": "Potassium",
+        "unit": "kg/ha",
+        "range": "100-900"
+      },
+      "pH": {
+        "name": "Soil pH",
+        "unit": "",
+        "range": "6.5-8.5"
+      },
+      "EC": {
+        "name": "Electrical Conductivity",
+        "unit": "dS/m",
+        "range": "0.2-1.0"
+      },
+      "OC": {
+        "name": "Organic Carbon",
+        "unit": "%",
+        "range": "0.1-1.5"
+      },
+      "S": {
+        "name": "Sulfur",
+        "unit": "ppm",
+        "range": "1-30"
+      },
+      "Zn": {
+        "name": "Zinc",
+        "unit": "ppm",
+        "range": "0.1-1.0"
+      },
+      "Fe": {
+        "name": "Iron",
+        "unit": "ppm",
+        "range": "0.2-10"
+      },
+      "Cu": {
+        "name": "Copper",
+        "unit": "ppm",
+        "range": "0.1-2.0"
+      },
+      "Mn": {
+        "name": "Manganese",
+        "unit": "ppm",
+        "range": "1-20"
+      },
+      "B": {
+        "name": "Boron",
+        "unit": "ppm",
+        "range": "0.1-2.5"
+      }
+    }
+  },
+  "preprocessing": {
+    "type": "standard_scaler",
+    "mean": [
+      246.8806818181818,
+      14.469318181818181,
+      498.5213068181818,
+      7.514261363636364,
+      0.5459090909090909,
+      0.6206960227272726,
+      7.562130681818181,
+      0.4899999999999999,
+      4.141789772727273,
+      0.9428693181818182,
+      8.64700284090909,
+      0.5869744318181818
+    ],
+    "scale": [
+      77.37298955818812,
+      21.88285564376901,
+      122.15550866014803,
+      0.5046069238507737,
+      0.14146161833801393,
+      0.9287777272785597,
+      4.486184759774318,
+      2.1153035458082816,
+      3.2207006103817823,
+      0.4540534046628202,
+      4.329545361130062,
+      0.568169978392266
+    ]
+  },
+  "output": {
+    "type": "classification",
+    "labels": [
+      "Less Fertile",
+      "Fertile",
+      "Highly Fertile"
+    ],
+    "label_mapping": {
+      "0": "Less Fertile",
+      "1": "Fertile",
+      "2": "Highly Fertile"
+    }
+  }
+}

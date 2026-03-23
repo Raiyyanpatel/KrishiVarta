@@ -1,0 +1,127 @@
+{
+  "model_name": "crop_disease",
+  "version": "1.0.0",
+  "model_type": "convnext_tiny",
+  "num_classes": 17,
+  "input": {
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "dtype": "float32",
+    "format": "NCHW"
+  },
+  "preprocessing": {
+    "type": "image_normalize",
+    "resize": [
+      224,
+      224
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "output": {
+    "name": "output",
+    "type": "classification",
+    "labels": [
+      "Corn___Common_Rust",
+      "Corn___Gray_Leaf_Spot",
+      "Corn___Healthy",
+      "Corn___Northern_Leaf_Blight",
+      "Potato___Early_Blight",
+      "Potato___Healthy",
+      "Potato___Late_Blight",
+      "Rice___Brown_Spot",
+      "Rice___Healthy",
+      "Rice___Leaf_Blast",
+      "Rice___Neck_Blast",
+      "Sugarcane___Bacterial_Blight",
+      "Sugarcane___Healthy",
+      "Sugarcane___Red_Rot",
+      "Wheat___Brown_Rust",
+      "Wheat___Healthy",
+      "Wheat___Yellow_Rust"
+    ],
+    "labels_readable": {
+      "Corn___Common_Rust": {
+        "crop": "Corn",
+        "condition": "Common Rust"
+      },
+      "Corn___Gray_Leaf_Spot": {
+        "crop": "Corn",
+        "condition": "Gray Leaf Spot"
+      },
+      "Corn___Healthy": {
+        "crop": "Corn",
+        "condition": "Healthy"
+      },
+      "Corn___Northern_Leaf_Blight": {
+        "crop": "Corn",
+        "condition": "Northern Leaf Blight"
+      },
+      "Potato___Early_Blight": {
+        "crop": "Potato",
+        "condition": "Early Blight"
+      },
+      "Potato___Healthy": {
+        "crop": "Potato",
+        "condition": "Healthy"
+      },
+      "Potato___Late_Blight": {
+        "crop": "Potato",
+        "condition": "Late Blight"
+      },
+      "Rice___Brown_Spot": {
+        "crop": "Rice",
+        "condition": "Brown Spot"
+      },
+      "Rice___Healthy": {
+        "crop": "Rice",
+        "condition": "Healthy"
+      },
+      "Rice___Leaf_Blast": {
+        "crop": "Rice",
+        "condition": "Leaf Blast"
+      },
+      "Rice___Neck_Blast": {
+        "crop": "Rice",
+        "condition": "Neck Blast"
+      },
+      "Sugarcane___Bacterial_Blight": {
+        "crop": "Sugarcane",
+        "condition": "Bacterial Blight"
+      },
+      "Sugarcane___Healthy": {
+        "crop": "Sugarcane",
+        "condition": "Healthy"
+      },
+      "Sugarcane___Red_Rot": {
+        "crop": "Sugarcane",
+        "condition": "Red Rot"
+      },
+      "Wheat___Brown_Rust": {
+        "crop": "Wheat",
+        "condition": "Brown Rust"
+      },
+      "Wheat___Healthy": {
+        "crop": "Wheat",
+        "condition": "Healthy"
+      },
+      "Wheat___Yellow_Rust": {
+        "crop": "Wheat",
+        "condition": "Yellow Rust"
+      }
+    }
+  }
+}
